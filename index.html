@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aims</title>
+  <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16181d" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="settings-btn" class="icon-btn" title="Edit aims" aria-label="Edit aims">⚙</button>
+
+  <main>
+    <h1 id="quarter"></h1>
+    <ul id="aims" class="aims"></ul>
+    <p id="empty" class="empty" hidden>No aims yet — click ⚙ to add some.</p>
+  </main>
+
+  <dialog id="settings">
+    <form method="dialog">
+      <h2>Aims for this quarter</h2>
+      <p class="hint">One aim per line. Order of lines = order on the page.</p>
+      <textarea id="aims-input" rows="8" spellcheck="true"
+        placeholder="Improve relations&#10;Build a friendship&#10;Start my own project"></textarea>
+      <div class="actions">
+        <button value="cancel" formnovalidate>Cancel</button>
+        <button id="save-btn" value="save" class="primary">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
